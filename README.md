@@ -4,40 +4,70 @@ The Micro manifesto
 
 ## Technology should work for you.
 
-Your life does not belong to tech companies. Your conversations, your memories, your attention. They shouldn't be the price of admission.
+Your life does not belong to tech companies. Your conversations, your memories, your attention. They shouldn’t be the price of admission.
 
-We’re building Micro: an open personal assistant for everyday life. A place to ask questions, make sense of things and get something done. Something useful that lets you get on with your day.
+## A personal space of your own.
+
+We’re building a personal space for mail, apps and assistants. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the software that runs the space. Micro is its built-in assistant.
+
+You should be able to run it yourself, ask someone you trust to host it, or use our hosted service. The space should remain yours whichever way you access it.
+
+## Your life should not depend on one account.
+
+An email address becomes part of your identity. Conversations, documents and everyday tools accumulate around it. Losing access to one provider’s account can disrupt all of them.
+
+We want a personal domain, useful software and the ability to move to add up to something more durable. Keeping your address and information should not require staying with the same company forever.
+
+## Choice without starting over.
+
+You shouldn’t have to leave every familiar service at once. Keep what works. Connect an existing mailbox, use a trusted mail provider to deliver messages, and choose where the rest of your space runs. That is the direction we are building towards.
+
+Independence does not mean operating every piece of infrastructure yourself. It means being able to replace a provider without losing the rest of your life online.
+
+## Apps for the things you do.
+
+A useful space needs more than a conversation box. A shopping list, a learning activity, a place to keep something you want to remember. Apps give those activities an interface of their own.
+
+You should be able to use an app, change it, make one with an assistant or bring one made elsewhere. Open source lets people contribute and adapt these tools instead of depending on a single app store.
+
+## Personal does not mean alone.
+
+Some things are private; others belong with family and friends. Sharing an activity should be as simple as sending a link. Sharing its saved information should be a separate, deliberate choice.
+
+Children need appropriate tools and real boundaries around accounts, data and spending. A family experience has to earn that trust through its design.
+
+## Assistance within your space.
+
+An assistant can help you understand a message, prepare a reply, remember a commitment or create an app. It should work with the tools you choose and the information you allow it to use.
+
+Reading your mail or opening an app should not require talking to a model. Assistance should be available when it helps, with clear permission for actions taken on your behalf.
 
 ## Help without the hooks.
 
-Our commitment is simple: no advertising, no selling your attention, no designing for addiction. An assistant should help you spend less time dealing with technology.
+Our commitment is simple: no selling your attention and no designing for addiction. Our own interfaces should serve the activity you came for. Third-party content and services may have their own advertising and policies; those dependencies should be clear.
 
-## An alternative you can be part of.
+The measure is whether the software helps you get on with your life.
 
-You shouldn't have to become a system administrator to have an alternative. Use Micro online. Tell us what helps and what gets in your way. Share the idea. You don't need to write code or run a server to help shape it.
+## Ownership has to work in practice.
 
-You shouldn't have to leave every familiar app at once, either. A useful assistant can be a place to start: one part of everyday life with more choice over the technology behind it.
+Available source code is a foundation. So are understandable permissions, open interfaces, usable exports and backups you can restore. Running your own server should not mean accepting a fragile system only its author can repair.
+
+We want setup and maintenance to become easier, with assistance that explains problems and carries out bounded, reviewable changes. Recovery must still work when the assistant does not.
 
 ## Public infrastructure for everyday life.
 
-We want personal assistance to become useful infrastructure: something people can access, understand and help improve. Built for public benefit, with room for other people and organisations to operate it too.
+We want this software to be useful infrastructure that people can understand, improve and operate independently. Built for public benefit, with room for individuals, families and other organisations to take part.
 
-Open source is one foundation. The people who use it matter just as much. What we build should be shaped by the lives it is meant to help.
-
-## Open means you have a choice.
-
-Start with our hosted service; we take care of running it. The code is available to inspect, change and run independently. You or someone you trust can run your own instance and choose its models.
+You don’t need to write code or run a server to shape it. The people who use it should help decide what matters.
 
 ## Independence is something we build.
 
-Micro still relies on external providers for some capabilities. Those dependencies should be visible, replaceable and under your control. Making them clearer, and making it easier to take your information to another instance, are work still ahead of us.
+Mu already brings apps, mail services and assistants together, but the complete experience described here is a direction. Connecting existing mailboxes, moving between providers, restoring a whole space and protecting separate child profiles still need work.
 
-## Make room for life.
-
-The goal is to make everyday life a little simpler. A useful answer. One small action. Something you no longer have to keep in your head.
+External models and connected services receive information needed for the operations you enable. Self-hosting does not make those dependencies disappear. We should make them visible and replaceable, and be honest about what works today.
 
 ## Help shape Micro.
 
-Start by using it. Tell us what you need, suggest an improvement, or share this manifesto with someone who wants an alternative. Your experience matters, whether or not you are technical.
+Use it. Tell us what helps and what gets in your way. Contribute an app, suggest an improvement or share the idea with someone who wants an alternative. A personal space should be shaped by the lives it serves.
 
-[Install the app](https://heymicro.org/app) · [Send feedback](https://heymicro.org/feedback)
+[Use Micro](https://micro.mu) · [Run Mu yourself](https://heymicro.org/install) · [Send feedback](https://heymicro.org/feedback)
