@@ -1,78 +1,53 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A personal space for mail, apps and assistants. Technology that works for you.">
-  <title>Hey Micro 👋</title>
+  <meta name="description" content="An open personal workspace for everyday life. Keep your mail, plans and apps together and ask Micro for help when you need it.">
+  <title>Hey Micro · Your everyday workspace</title>
   <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="marketing">
   <main>
-    <header>Hey Micro 👋</header>
-
-    <h1>Technology should<br>work for you.</h1>
-
-    <p class="lead">Your life does not belong to tech companies. Your conversations, your memories, your attention. They shouldn’t be the price of admission.</p>
-
-    <h2>A personal space of your own.</h2>
-    <p>We’re building a personal space for mail, apps and assistants. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the software that runs the space. Micro is its built-in assistant.</p>
-    <p>You should be able to run it yourself, ask someone you trust to host it, or use our hosted service. The space should remain yours whichever way you access it.</p>
-
-    <h2>Your life should not depend on one account.</h2>
-    <p>An email address becomes part of your identity. Conversations, documents and everyday tools accumulate around it. Losing access to one provider’s account can disrupt all of them.</p>
-    <p>We want a personal domain, useful software and the ability to move to add up to something more durable. Keeping your address and information should not require staying with the same company forever.</p>
-
-    <h2>Choice without starting over.</h2>
-    <p>You shouldn’t have to leave every familiar service at once. Keep what works. Connect an existing mailbox, use a trusted mail provider to deliver messages, and choose where the rest of your space runs. That is the direction we are building towards.</p>
-    <p>Independence does not mean operating every piece of infrastructure yourself. It means being able to replace a provider without losing the rest of your life online.</p>
-
-    <h2>Apps for the things you do.</h2>
-    <p>A useful space needs more than a conversation box. A shopping list, a learning activity, a place to keep something you want to remember. Apps give those activities an interface of their own.</p>
-    <p>You should be able to use an app, change it, make one with an assistant or bring one made elsewhere. Open source lets people contribute and adapt these tools instead of depending on a single app store.</p>
-
-    <h2>Personal does not mean alone.</h2>
-    <p>Some things are private; others belong with family and friends. Sharing an activity should be as simple as sending a link. Sharing its saved information should be a separate, deliberate choice.</p>
-    <p>Children need appropriate tools and real boundaries around accounts, data and spending. A family experience has to earn that trust through its design.</p>
-
-    <h2>Assistance within your space.</h2>
-    <p>An assistant can help you understand a message, prepare a reply, remember a commitment or create an app. It should work with the tools you choose and the information you allow it to use.</p>
-    <p>Reading your mail or opening an app should not require talking to a model. Assistance should be available when it helps, with clear permission for actions taken on your behalf.</p>
-
-    <h2>Help without the hooks.</h2>
-    <p>Our commitment is simple: no selling your attention and no designing for addiction. Our own interfaces should serve the activity you came for. Third-party content and services may have their own advertising and policies; those dependencies should be clear.</p>
-    <p>The measure is whether the software helps you get on with your life.</p>
-
-    <h2>Ownership has to work in practice.</h2>
-    <p>Available source code is a foundation. So are understandable permissions, open interfaces, usable exports and backups you can restore. Running your own server should not mean accepting a fragile system only its author can repair.</p>
-    <p>We want setup and maintenance to become easier, with assistance that explains problems and carries out bounded, reviewable changes. Recovery must still work when the assistant does not.</p>
-
-    <h2>Public infrastructure for everyday life.</h2>
-    <p>We want this software to be useful infrastructure that people can understand, improve and operate independently. Built for public benefit, with room for individuals, families and other organisations to take part.</p>
-    <p>You don’t need to write code or run a server to shape it. The people who use it should help decide what matters.</p>
-
-    <h2>Independence is something we build.</h2>
-    <p>Mu already brings apps, mail services and assistants together, but the complete experience described here is a direction. Connecting existing mailboxes, moving between providers, restoring a whole space and protecting separate child profiles still need work.</p>
-    <p>External models and connected services receive information needed for the operations you enable. Self-hosting does not make those dependencies disappear. We should make them visible and replaceable, and be honest about what works today.</p>
-
-    <h2>Help shape Micro.</h2>
-    <p>Use it. Tell us what helps and what gets in your way. Contribute an app, suggest an improvement or share the idea with someone who wants an alternative. A personal space should be shaped by the lives it serves.</p>
-    <div class="actions">
-      <a class="button" href="https://micro.mu">Use Micro</a>
-      <a href="/app">Install the app</a>
-      <a href="/feedback">Send feedback</a>
-    </div>
-
-    <footer>
-      Your personal space. Powered by Mu.<br>
-      Developed and operated by Micro XYZ LTD.
-      <div class="actions">
-        <a href="https://github.com/micro/mu">Source code</a>
-        <a href="/install">Run Mu yourself</a>
-        <a href="/privacy">Privacy</a>
+    <header class="site-header">
+      <a href="/">Hey Micro</a>
+      <nav aria-label="Main navigation">
+        <a href="/pricing/">Pricing</a>
+        <a href="https://micro.mu/login">Sign in</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <h1>A little help with everyday life.</h1>
+      <p class="lead">Keep your mail, plans and favourite apps together. Ask Micro for help with the bits you’d rather get off your mind.</p>
+      <a class="button" href="https://micro.mu/signup">Get started</a>
+    </section>
+    <figure class="product-preview">
+      <img src="/images/workspace-preview.png" width="1200" height="800" alt="The Mu Home Overview with Ask Micro, apps, upcoming events, and Inbox messages.">
+      <figcaption>Home in Mu, with sample apps, events and messages.</figcaption>
+    </figure>
+    <section class="everyday" aria-labelledby="everyday-title">
+      <h2 id="everyday-title">The things you come back to every day</h2>
+      <div class="feature-grid">
+        <div><h3>See what’s coming up</h3><p>Check your calendar and upcoming events from Home.</p></div>
+        <div><h3>Keep the list handy</h3><p>Open Shopping List, plan meals for the week or pick a learning app for the kids.</p></div>
+        <div><h3>Ask for a reminder</h3><p>Tell Micro what you need to remember. The reminder appears in your Inbox when it’s due.</p></div>
       </div>
+    </section>
+    <section class="open-section" aria-labelledby="feed-title">
+      <h2 id="feed-title">Catch up on the news</h2>
+      <figure class="product-preview">
+        <img src="/images/feed-preview.png" width="1440" height="1300" loading="lazy" alt="Mu’s Home Feed with Blog, News, Prayer, Markets, Images and Video cards.">
+        <figcaption>Home Feed with sample content. Images from NASA and the Library of Congress.</figcaption>
+      </figure>
+    </section>
+    <section class="open-section">
+      <h2>A workspace you can run yourself</h2>
+      <p>Hey Micro runs on Mu, open-source software for mail, apps and assistants. Use the hosted workspace at micro.mu or install Mu on your own server.</p>
+      <div class="inline-links"><a href="/install/">Run Mu yourself</a><a href="/manifesto/">Read the manifesto</a></div>
+    </section>
+    <footer class="inline-links">
+      <a href="/app/">Download</a><a href="https://micro.mu/blog">Blog</a><a href="https://micro.mu/developers">Developers</a><a href="/privacy/">Privacy</a><a href="/feedback/">Feedback</a>
     </footer>
   </main>
 </body>
 </html>
-
