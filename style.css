@@ -73,3 +73,34 @@
     [hidden] { display: none !important; }
     #feedback-status:empty { display: none; }
 
+
+/* Product and pricing pages */
+.marketing { background: #f6f4ec; color: #26392f; }
+.marketing main { max-width: 1120px; padding: 24px clamp(20px, 5vw, 64px) 40px; }
+.site-header, .site-header nav, .inline-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
+.site-header { justify-content: space-between; margin-bottom: clamp(44px, 8vw, 100px); }
+.site-header > a { font-size: 1.18rem; }
+.site-header nav { font-size: .9rem; }
+.site-header nav a:hover, .site-header [aria-current] { text-decoration: underline; }
+.marketing .hero { max-width: 720px; margin-bottom: clamp(36px, 6vw, 64px); }
+.marketing h1 { font-size: clamp(44px, 7vw, 78px); margin-bottom: 20px; }
+.marketing .lead { max-width: 620px; color: #46564d; }
+.marketing .button { display: inline-block; background: #285c45; }
+.marketing .button:hover { background: #1c4a35; }
+.product-preview { margin: 0; }
+.product-preview img { display: block; width: 100%; height: auto; border: 1px solid #dadfd4; border-radius: 12px; box-shadow: 0 12px 36px #26392f15; }
+.product-preview figcaption, .plan-note { color: #526158; font-size: .85rem; margin-top: 10px; }
+.everyday, .open-section { margin-top: clamp(44px, 8vw, 80px); }
+.marketing h2 { font-size: clamp(24px, 4vw, 36px); line-height: 1.25; margin: 0 0 18px; }
+.feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.feature-grid > * { min-width: 0; border-radius: 12px; background: #fffdf8; padding: 22px; }
+.feature-grid h3, .plans h2 { font-size: 1.08rem; line-height: 1.4; margin: 0 0 8px; }
+.feature-grid p { font-size: .93rem; margin: 0; }
+.plans > section { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.plans .price { font-size: 1.35rem; font-weight: 650; }
+.plans .button { margin-top: auto; }
+.open-section > p { max-width: 650px; }
+@media (max-width: 720px) {
+  .feature-grid { grid-template-columns: 1fr; }
+  .marketing .lead { font-size: 19px; }
+}
