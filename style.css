@@ -45,7 +45,8 @@
     label { display: grid; gap: 8px; }
     input, textarea { width: 100%; min-width: 0; padding: 12px; border: 1px solid #b9bcb1; border-radius: 6px; background: #fff; color: inherit; font: inherit; }
     textarea { resize: vertical; }
-    input:focus-visible, textarea:focus-visible, button:focus-visible { outline: 2px solid #496348; outline-offset: 3px; }
+    input:focus, textarea:focus { outline: none; border-color: #496348; box-shadow: inset 0 0 0 1px #496348; }
+    button:focus-visible { outline: 2px solid #496348; outline-offset: 3px; }
     button { border: 0; font: inherit; cursor: pointer; justify-self: start; }
     .hint { font-size: 15px; color: #66685e; margin: 0; }
 
