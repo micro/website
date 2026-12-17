@@ -18,6 +18,10 @@ An email address becomes part of your identity. Conversations, documents and eve
 
 We want a personal domain, useful software and the ability to move to add up to something more durable. Keeping your address and information should not require staying with the same company forever.
 
+## Convenience without dependence.
+
+We shouldn't have to choose between managing dozens of disconnected services and entrusting our entire digital lives to one company. An alternative should bring things together without locking people in.
+
 ## Choice without starting over.
 
 You shouldn’t have to leave every familiar service at once. Keep what works. Connect an existing mailbox, use a trusted mail provider to deliver messages, and choose where the rest of your space runs. That is the direction we are building towards.
