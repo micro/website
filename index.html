@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An independent personal workspace. Keep up with what matters, organise your life and get help when you need it.">
-  <title>Hey Micro · Your own place on the internet</title>
+  <meta name="description" content="Micro builds an independent, open-source personal workspace for staying informed, getting things done and taking back control of your digital life.">
+  <title>Micro · The internet should work for you</title>
   <link rel="stylesheet" href="/style.css">
 </head>
 <body class="marketing">
   <main>
     <header class="site-header">
-      <a href="/">Hey Micro 👋</a>
+      <a href="/" aria-label="Micro home">Micro</a>
       <nav aria-label="Main navigation">
+        <a href="/manifesto/">About</a>
         <a href="/blog/">Blog</a>
         <a href="/pricing/">Pricing</a>
         <a href="/support/">Support</a>
@@ -19,11 +20,11 @@
       </nav>
     </header>
     <section class="hero">
-      <h1>Your own place on the internet.</h1>
-      <p class="lead">Keep up with what matters, organise your life and get help when you need it. An independent workspace designed to serve you, not advertisers.</p>
+      <h1>The internet should work for you.</h1>
+      <p class="lead">An independent, open-source personal workspace for staying informed, getting things done and taking back control of your digital life.</p>
       <div class="actions">
-        <a class="button" href="/pricing/">View plans</a>
-        <a href="/support/">Support our mission</a>
+        <a class="button" href="https://micro.mu/">Start using Micro</a>
+        <a href="/install/">Run it yourself</a>
       </div>
     </section>
     <figure class="product-preview">
@@ -31,27 +32,39 @@
       <figcaption>Home Overview with sample apps, recent activity, events and messages.</figcaption>
     </figure>
     <section class="everyday" aria-labelledby="everyday-title">
-      <h2 id="everyday-title">The things you come back to every day</h2>
-      <div class="feature-grid">
-        <div><h3>See what’s coming up</h3><p>Check your calendar and upcoming events from Home.</p></div>
-        <div><h3>Keep the list handy</h3><p>Jot down a note, plan meals for the week or open a learning game with the kids.</p></div>
-        <div><h3>Ask for a reminder</h3><p>Tell Micro what you need to remember. The reminder appears in your Inbox when it’s due.</p></div>
+      <h2 id="everyday-title">A little more independence, every day.</h2>
+      <div class="feature-grid mission-grid">
+        <div><h3>Stay informed.</h3><p>Catch up on what matters with a start page and a morning brief. No endless scroll to keep you there.</p></div>
+        <div><h3>Own your workspace.</h3><p>Keep notes, files, messages, plans and useful apps together in one personal space.</p></div>
+        <div><h3>Get help when you need it.</h3><p>Ask Micro to help with everyday tasks, without making a model the only way to use your tools.</p></div>
+        <div><h3>Choose where it runs.</h3><p>Use our hosted workspace or run Mu, the open-source software behind Micro, on your own computer or server.</p></div>
       </div>
     </section>
     <section class="open-section" aria-labelledby="feed-title">
-      <h2 id="feed-title">Catch up on the news</h2>
+      <h2 id="feed-title">A calmer way to keep up.</h2>
       <figure class="product-preview">
         <img src="/images/feed-preview.png" width="1440" height="1200" loading="lazy" alt="Micro’s Home Feed with Blog, News, Prayer, Markets, Images and Video cards.">
         <figcaption>Home Feed with sample content. Images from NASA and the Library of Congress.</figcaption>
       </figure>
+      <p class="preview-link"><a href="https://micro.mu/">Explore the start page</a></p>
     </section>
-    <section class="open-section">
-      <h2>A space you can host yourself</h2>
-      <p>Use Micro at micro.mu, or run your own workspace with Mu, the open-source software behind Micro.</p>
-      <div class="inline-links"><a href="/install/">Host your own space</a><a href="/manifesto/">Read the manifesto</a><a href="/support/">Support Micro</a></div>
+    <section class="open-section" aria-labelledby="mission-title">
+      <h2 id="mission-title">Help build a better internet.</h2>
+      <p>We want technology to work for people, not advertisers. We build open software that people can run independently, and welcome support from individuals and organisations who share that mission.</p>
+      <div class="actions">
+        <a class="button" href="/support/">Support Micro</a>
+        <a href="/manifesto/">Read our manifesto</a>
+        <a href="https://github.com/micro/mu">Source code</a>
+      </div>
     </section>
-    <footer class="inline-links">
-      <a href="/app/">Download</a><a href="https://micro.mu/developers">Developers</a><a href="/privacy/">Privacy</a><a href="/feedback/">Feedback</a>
+    <footer class="site-footer">
+      <div class="inline-links">
+        <a href="/app/">Download</a><a href="/pricing/">Pricing</a><a href="/install/">Self-host</a><a href="/privacy/">Privacy</a><a href="/feedback/">Feedback</a>
+      </div>
+      <div class="inline-links project-links">
+        <a href="https://github.com/micro">Open source</a><a href="https://go-micro.dev/">Go Micro</a><a href="https://m3o.com/">M3O</a>
+      </div>
+      <span>Micro XYZ Ltd</span>
     </footer>
   </main>
 </body>
