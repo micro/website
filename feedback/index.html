@@ -4,13 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Help shape Micro. Tell us what would make it useful in your daily life.">
-  <title>Send feedback — Hey Micro</title>
+  <title>Send feedback — Micro</title>
   <link rel="stylesheet" href="/style.css">
   <script defer src="/feedback.js"></script>
 </head>
 <body class="interaction">
   <main>
-    <header><a href="/">Hey Micro 👋</a></header>
+    <header class="site-header">
+      <a href="/" aria-label="Micro home">Micro</a>
+      <nav aria-label="Main navigation">
+        <a href="/manifesto/">About</a>
+        <a href="/blog/">Blog</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/support/">Support</a>
+        <a href="https://micro.mu/login">Sign in</a>
+      </nav>
+    </header>
     <h1>Help shape Micro.</h1>
     <p class="lead">Tell us what would make Micro useful in your daily life.</p>
     <form id="feedback-form" method="post" action="https://micro.mu/forms/submit?id=3a1264bb-ef86-44e9-8a0d-41e8353333a3">
