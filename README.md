@@ -8,7 +8,7 @@ Your life does not belong to tech companies. Your conversations, your memories, 
 
 ## A personal space of your own.
 
-We’re building a personal space for mail, apps and assistants. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the open-source software that runs the space. Micro is the personal workspace and its built-in assistant.
+Micro is your own place on the internet. A workspace you control, with the tools you need and an assistant that works for you. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the open-source software behind Micro.
 
 You should be able to run it yourself, ask someone you trust to host it, or use our hosted service. The space should remain yours whichever way you access it.
 
@@ -27,6 +27,12 @@ We shouldn't have to choose between managing dozens of disconnected services and
 You shouldn’t have to leave every familiar service at once. Keep what works. Connect an existing mailbox, use a trusted mail provider to deliver messages, and choose where the rest of your space runs. That is the direction we are building towards.
 
 Independence does not mean operating every piece of infrastructure yourself. It means being able to replace a provider without losing the rest of your life online.
+
+## Open protocols, familiar tools.
+
+Your workspace should not depend on a single interface. A mailbox should work with ordinary mail clients, files with standard file clients, and conversations with compatible messaging clients. Mu already implements IMAP, SMTP, XMPP, SSH and SFTP, and lets software and assistants connect through HTTP and MCP. Operators decide which interfaces to enable and how to expose them securely.
+
+We want calendar and contacts to work with familiar clients too, using CalDAV and CardDAV. That is work still ahead of us. Running a server should be straightforward; connecting to someone else’s server should be simpler still. Both should respect your account and permissions.
 
 ## Apps for the things you do.
 
@@ -66,7 +72,7 @@ You don’t need to write code or run a server to shape it. The people who use i
 
 ## Independence is something we build.
 
-Mu already brings apps, mail services and assistants together, but the complete experience described here is a direction. Connecting existing mailboxes, moving between providers, restoring a whole space and protecting separate child profiles still need work.
+Mu already brings apps, mail services and assistants together, but the complete experience described here is a direction. Connecting existing mailboxes, calendar and contact sync, moving between providers, restoring a whole space and protecting separate child profiles still need work.
 
 External models and connected services receive information needed for the operations you enable. Self-hosting does not make those dependencies disappear. We should make them visible and replaceable, and be honest about what works today.
 
