@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What a personal server can offer beyond file storage: independent apps, services, assistants and an exit path. Run it at home or choose a host you trust.">
+  <title>The case for a personal server · Micro</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="canonical" href="https://heymicro.org/blog/the-case-for-a-personal-server/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Micro">
+  <meta property="og:title" content="The case for a personal server · Micro">
+  <meta property="og:description" content="What a personal server can offer beyond file storage: independent apps, services, assistants and an exit path. Run it at home or choose a host you trust.">
+  <meta property="og:url" content="https://heymicro.org/blog/the-case-for-a-personal-server/">
+  <meta property="og:image" content="https://heymicro.org/images/workspace-preview.png">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Micro workspace overview with apps, recent activity, upcoming events and Inbox.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The case for a personal server · Micro">
+  <meta name="twitter:description" content="What a personal server can offer beyond file storage: independent apps, services, assistants and an exit path. Run it at home or choose a host you trust.">
+  <meta name="twitter:image" content="https://heymicro.org/images/workspace-preview.png">
+  <meta name="twitter:image:alt" content="Micro workspace overview with apps, recent activity, upcoming events and Inbox.">
+  <link rel="alternate" type="application/rss+xml" title="Micro Blog" href="https://heymicro.org/blog/feed.xml">
+  <meta property="article:published_time" content="2026-12-20">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The case for a personal server",
+  "description": "What a personal server can offer beyond file storage: independent apps, services, assistants and an exit path. Run it at home or choose a host you trust.",
+  "url": "https://heymicro.org/blog/the-case-for-a-personal-server/",
+  "mainEntityOfPage": "https://heymicro.org/blog/the-case-for-a-personal-server/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Micro",
+    "url": "https://heymicro.org/"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Micro",
+    "url": "https://heymicro.org/"
+  },
+  "datePublished": "2026-12-20"
+}
+  </script>
+</head>
+<body>
+  <main>
+    <header class="site-header">
+      <a href="/" aria-label="Micro home">Micro</a>
+      <nav aria-label="Main navigation">
+        <a href="/manifesto/">About</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/support/">Support</a>
+        <a href="https://micro.mu/login">Sign in</a>
+      </nav>
+    </header>
+    <p><a href="/blog/">Back to Blog</a></p>
+    <article>
+      <h1>The case for a personal server</h1>
+      <p class="lead">The internet taught us to rent a separate account for almost everything. A personal server asks whether those useful capabilities could live together somewhere we control.</p>
+      <p><time datetime="2026-12-20">20 December 2026</time> · Micro</p>
+      <p>A personal server need not be a computer in a cupboard. It can be a small machine at home, a virtual server rented from a host, or software operated on your behalf. The important distinction is whether you can choose who runs it, control how it connects to other services, and recover your information if you want to move.</p>
+      <h2>Start with everyday tasks</h2>
+      <p>The value of a personal server is not its number of installed services. It is whether you can sit down in the morning, read something worth knowing, check appointments, find a document and do something useful without opening twelve browser tabs. Small apps can give each activity a proper interface; a personal assistant can help when a request is easier to express in words.</p>
+      <p>None of these capabilities should be valuable only to someone who enjoys configuring servers. A workspace that requires endless maintenance becomes another job. Ease of setup, understandable permissions and reliable updates matter as much as the feature list.</p>
+      <h2>Keep your choices open</h2>
+      <p>A personal server doesn't have to do everything itself. You can use a reliable mail provider for email delivery and a local model for some AI requests, or a remote model when you need its capability. Compatibility with ordinary clients is another form of choice. Existing protocols let you use software you already know without being tied to a particular interface.</p>
+      <p><a href="https://eigen.is/support/self-hosting/get-started">Eigen</a> offers one practical illustration of this approach for workspace applications, with a setup that lets the operator host mail or keep an existing provider. <a href="https://nextcloud.com/">Nextcloud</a> illustrates the value of a broader self-hosted collaboration platform. These projects show that independent hosting can be a realistic choice rather than an ideological requirement to abandon every service.</p>
+      <h2>What running it yourself requires</h2>
+      <p>Self-hosting puts responsibilities on the operator: keeping software updated, protecting credentials, controlling public access and maintaining backups. Test restoring data somewhere separate from the live server. A backup that has never been restored is not proof that you can recover a workspace.</p>
+      <p>Ordinary people should also be able to choose managed hosting. Paying someone to operate infrastructure can be a good trade, provided you understand the dependencies and are not locked in. An independent product should make the exit path usable, not merely technically possible.</p>
+      <h2>Our approach</h2>
+      <p><a href="https://github.com/micro/mu">Mu</a> packages a personal workspace, services, apps and agent runtime into one Go binary. There is a <a href="/install/">local installation path</a> and the repository documents <a href="https://github.com/micro/mu/blob/main/docs/HOSTING.md">Docker, server hosting and backups</a>. Core tools work without a model; an assistant is enabled by configuring a compatible provider.</p>
+      <p>This is a foundation, not a claim that every deployment is maintenance-free. The product still needs better migration, integration setup and recovery experiences. We want the hosted Micro workspace to feel simple enough for everyday use, and Mu to remain a credible option for the people who choose to operate their own software.</p>
+      <p>Read our <a href="/manifesto/">manifesto</a> or <a href="/blog/who-should-own-your-ai-assistant/">consider what ownership means when your workspace includes an AI assistant</a>.</p>
+    </article>
+    <footer><a href="/blog/">Blog</a> · <a href="/feedback/">Feedback</a></footer>
+  </main>
+</body>
+</html>
