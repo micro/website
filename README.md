@@ -1,6 +1,6 @@
 # Micro
 
-The Micro manifesto. Hey Micro (heymicro.org) is our public mission and project website; micro.mu is the hosted workspace. Mu is the open-source software behind Micro.
+The Micro manifesto. Hey Micro (heymicro.org) is our public mission and project website; micro.mu is the hosted workspace. Micro is open source and can be self-hosted.
 
 ## Technology should work for you.
 
@@ -8,7 +8,7 @@ Your life does not belong to tech companies. Your conversations, your memories, 
 
 ## A personal space of your own.
 
-Micro is your own place on the internet. A workspace you control, with the tools you need and an assistant that works for you. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the open-source software behind Micro.
+Micro is your own place on the internet. A workspace you control, with the tools you need and an assistant that works for you. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Micro is open source and can be self-hosted.
 
 You should be able to run it yourself, ask someone you trust to host it, or use our hosted service. The space should remain yours whichever way you access it.
 
@@ -30,7 +30,7 @@ Independence does not mean operating every piece of infrastructure yourself. It 
 
 ## Open protocols, familiar tools.
 
-Your workspace should not depend on a single interface. A mailbox should work with ordinary mail clients, files with standard file clients, and conversations with compatible messaging clients. Mu already implements IMAP, SMTP, XMPP, SSH and SFTP, and lets software and assistants connect through HTTP and MCP. Operators decide which interfaces to enable and how to expose them securely.
+Your workspace should not depend on a single interface. A mailbox should work with ordinary mail clients, files with standard file clients, and conversations with compatible messaging clients. Micro already implements IMAP, SMTP, XMPP, SSH and SFTP, and lets software and assistants connect through HTTP and MCP. Operators decide which interfaces to enable and how to expose them securely.
 
 We want calendar and contacts to work with familiar clients too, using CalDAV and CardDAV. That is work still ahead of us. Running a server should be straightforward; connecting to someone else’s server should be simpler still. Both should respect your account and permissions.
 
@@ -72,7 +72,7 @@ You don’t need to write code or run a server to shape it. The people who use i
 
 ## Independence is something we build.
 
-Mu already brings apps, mail services and assistants together, but the complete experience described here is a direction. Connecting existing mailboxes, calendar and contact sync, moving between providers, restoring a whole space and protecting separate child profiles still need work.
+Micro already brings apps, mail services and assistants together, but the complete experience described here is a direction. Connecting existing mailboxes, calendar and contact sync, moving between providers, restoring a whole space and protecting separate child profiles still need work.
 
 External models and connected services receive information needed for the operations you enable. Self-hosting does not make those dependencies disappear. We should make them visible and replaceable, and be honest about what works today.
 
@@ -80,7 +80,7 @@ External models and connected services receive information needed for the operat
 
 Use it. Tell us what helps and what gets in your way. Contribute an app, suggest an improvement or share the idea with someone who wants an alternative. A personal space should be shaped by the lives it serves.
 
-[Use Micro](https://micro.mu) · [Run Mu yourself](https://heymicro.org/install) · [Send feedback](https://heymicro.org/feedback)
+[Use Micro](https://micro.mu) · [Run Micro yourself](https://heymicro.org/install) · [Send feedback](https://heymicro.org/feedback)
 
 
 ## Website publishing
