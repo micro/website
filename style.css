@@ -105,3 +105,16 @@
   .feature-grid { grid-template-columns: 1fr; }
   .marketing .lead { font-size: 19px; }
 }
+
+/* Shared Micro identity and mission landing. */
+.mission-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.preview-link { margin-top: 12px; }
+.site-footer { display: grid; gap: 12px; }
+.site-footer .inline-links { gap: 8px 20px; }
+.site-header > a { font-weight: 650; letter-spacing: -.03em; }
+@media (max-width: 720px) {
+  .mission-grid { grid-template-columns: 1fr; }
+  .site-header { align-items: flex-start; gap: 14px; }
+  .site-header nav { gap: 8px 16px; }
+  .site-header nav a { padding: 5px 0; }
+}
