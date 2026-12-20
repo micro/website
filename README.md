@@ -75,3 +75,8 @@ External models and connected services receive information needed for the operat
 Use it. Tell us what helps and what gets in your way. Contribute an app, suggest an improvement or share the idea with someone who wants an alternative. A personal space should be shaped by the lives it serves.
 
 [Use Micro](https://micro.mu) · [Run Mu yourself](https://heymicro.org/install) · [Send feedback](https://heymicro.org/feedback)
+
+
+## Website publishing
+
+Every public HTML page has a unique title and description, its canonical https://heymicro.org URL, and Open Graph and social preview metadata. The homepage describes the WebSite and Organization; blog posts use BlogPosting structured data. When adding a post, link it from the blog index, add its URL to sitemap.xml, and add an item to blog/feed.xml with its actual title, summary and publication date if known. Use the actual visible article author and date in structured data; do not invent dates or keywords. The social preview image is the existing public workspace screenshot. Keep internal links canonical and descriptions specific to the page.

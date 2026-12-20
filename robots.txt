@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heymicro.org/sitemap.xml
