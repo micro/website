@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Micro Blog</title>
+    <link>https://heymicro.org/blog/</link>
+    <description>Ideas on digital ownership, self-hosting, personal AI and an internet that works for people, with product news and updates from Micro.</description>
+    <language>en</language>
+    <atom:link href="https://heymicro.org/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Your digital identity should belong to you</title>
+      <link>https://heymicro.org/blog/your-digital-identity-should-belong-to-you/</link>
+      <guid isPermaLink="true">https://heymicro.org/blog/your-digital-identity-should-belong-to-you/</guid>
+      <description>Why email and online accounts have become our digital identity, what makes switching providers difficult, and how a personal workspace could give us more control.</description>
+    </item>
+    <item>
+      <title>Introducing your new workspace</title>
+      <link>https://heymicro.org/blog/introducing-your-new-workspace/</link>
+      <guid isPermaLink="true">https://heymicro.org/blog/introducing-your-new-workspace/</guid>
+      <description>Meet Micro, an open personal workspace that brings your calendar, Inbox, favourite apps, reminders and AI assistance together.</description>
+    </item>
+    <item>
+      <title>Building a dashboard for family life</title>
+      <link>https://heymicro.org/blog/family-dashboard/</link>
+      <guid isPermaLink="true">https://heymicro.org/blog/family-dashboard/</guid>
+      <description>How a personal workspace can bring a family’s calendar, shopping lists, reminders and apps together on a phone, tablet or computer.</description>
+    </item>
+  </channel>
+</rss>
