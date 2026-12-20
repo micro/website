@@ -7,6 +7,12 @@
     <language>en</language>
     <atom:link href="https://heymicro.org/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Protocols can win</title>
+      <link>https://heymicro.org/blog/protocols-can-win/</link>
+      <guid isPermaLink="true">https://heymicro.org/blog/protocols-can-win/</guid>
+      <description>From email, RSS and XMPP to CalDAV, ActivityPub and MCP: why open protocols can restore choice in the internet and the emerging personal AI workspace.</description>
+    </item>
+    <item>
       <title>Google Workspace alternatives: what are you really replacing?</title>
       <link>https://heymicro.org/blog/google-workspace-alternatives/</link>
       <guid isPermaLink="true">https://heymicro.org/blog/google-workspace-alternatives/</guid>
