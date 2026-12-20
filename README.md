@@ -1,6 +1,6 @@
-# Hey Micro 👋
+# Micro
 
-The Micro manifesto
+The Micro manifesto. Hey Micro (heymicro.org) is our public mission and project website; micro.mu is the hosted workspace. Mu is the open-source software behind Micro.
 
 ## Technology should work for you.
 
@@ -8,7 +8,7 @@ Your life does not belong to tech companies. Your conversations, your memories, 
 
 ## A personal space of your own.
 
-We’re building a personal space for mail, apps and assistants. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the software that runs the space. Micro is its built-in assistant.
+We’re building a personal space for mail, apps and assistants. Somewhere to read a message, keep a list, help a child learn or ask for help with your day. Mu is the open-source software that runs the space. Micro is the personal workspace and its built-in assistant.
 
 You should be able to run it yourself, ask someone you trust to host it, or use our hosted service. The space should remain yours whichever way you access it.
 
