@@ -7,6 +7,13 @@
     <language>en</language>
     <atom:link href="https://heymicro.org/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>No ads. No algorithms. No tracking.</title>
+      <link>https://heymicro.org/blog/no-ads-no-algorithms-no-tracking/</link>
+      <guid isPermaLink="true">https://heymicro.org/blog/no-ads-no-algorithms-no-tracking/</guid>
+      <description>When Mu was a personal server, these were the first words on the page. What do they mean now that Micro is a personal AI workspace?</description>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>The path out of Google</title>
       <link>https://heymicro.org/blog/the-path-out-of-google/</link>
       <guid isPermaLink="true">https://heymicro.org/blog/the-path-out-of-google/</guid>
