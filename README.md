@@ -86,3 +86,9 @@ Use it. Tell us what helps and what gets in your way. Contribute an app, suggest
 ## Website publishing
 
 Every public HTML page has a unique title and description, its canonical https://heymicro.org URL, and Open Graph and social preview metadata. The homepage describes the WebSite and Organization; blog posts use BlogPosting structured data. When adding a post, link it from the blog index, add its URL to sitemap.xml, and add an item to blog/feed.xml with its actual title, summary and publication date if known. Use the actual visible article author and date in structured data; do not invent dates or keywords. The social preview image is the existing public workspace screenshot. Keep internal links canonical and descriptions specific to the page.
+
+## Website counts
+
+Run `awk -f counts.awk /path/to/heymicro-access.log` against a dedicated combined-format access log for the period of interest. Keep logs outside the website. The host must log the original request including the query string and bypass caching for /action.txt. Confirm a test click increments the relevant counter before relying on the numbers.
+
+Home, pricing, install and setup-form count page requests. Other rows count link clicks, including repeat clicks. These are approximate, with basic bot filtering. Caching, privacy preferences and script blocking can reduce counts. Compare with actual registrations, form responses and payments separately. No visitor identifiers are assigned.
