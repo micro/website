@@ -49,6 +49,7 @@
   ]
 }
   </script>
+  <script defer src="/actions.js"></script>
 </head>
 <body class="marketing">
   <main>
@@ -63,25 +64,31 @@
       </nav>
     </header>
     <section class="hero">
-      <h1>The internet should work for you.</h1>
-      <p class="lead">Your own place on the internet. An independent, open-source personal AI workspace with the tools you need and an assistant that works for you.</p>
+      <h1>Your personal AI workspace.</h1>
+      <p class="lead">Keep your mail, notes and calendar together. Ask Micro to plan your day or describe an app you’d like to build.</p>
       <div class="actions">
-        <a class="button" href="https://micro.mu/">Start using Micro</a>
-        <a href="/install/">Run it yourself</a>
+        <a class="button" href="https://micro.mu/signup" data-action="signup">Get started free</a>
+        <a href="https://micro.mu/apps" data-action="apps">Try apps without an account</a>
       </div>
+      <p class="offer">AI uses credits. <a href="/pricing/">Plans with a daily brief start at $12/month</a>. Micro is open source. You can also <a href="/install/">run it yourself</a>.</p>
     </section>
     <figure class="product-preview">
       <img src="/images/workspace-preview.png" width="1440" height="800" alt="Micro’s Home Overview with Ask Micro, two rows of apps, Recent, Upcoming and Inbox.">
       <figcaption>Home Overview with sample apps, recent activity, events and messages.</figcaption>
     </figure>
     <section class="everyday" aria-labelledby="everyday-title">
-      <h2 id="everyday-title">A little more independence, every day.</h2>
+      <h2 id="everyday-title">What would you like to do?</h2>
       <div class="feature-grid mission-grid">
-        <div><h3>Stay informed.</h3><p>Catch up on what matters with a start page and a morning brief. No endless scroll to keep you there.</p></div>
-        <div><h3>Own your workspace.</h3><p>Keep notes, files, messages, plans and useful apps together. Connect familiar clients using open protocols where supported.</p></div>
-        <div><h3>Get help when you need it.</h3><p>Ask Micro to help with everyday tasks, without making a model the only way to use your tools.</p></div>
-        <div><h3>Choose where it runs.</h3><p>Use our hosted workspace or run Micro on your own computer or server.</p></div>
+        <div><h3>Plan a busy morning</h3><p>Give Micro your deadlines and meetings. Ask it to find an hour for focused work.</p></div>
+        <div><h3>Keep track of a project</h3><p>Save your notes, files and dates in one workspace. Use them without spending AI credits.</p></div>
+        <div><h3>Make your own app</h3><p>Describe a tool in Studio, like a reading log for your family. Try it, refine it and publish it when you’re ready.</p></div>
+        <div><h3>Get a morning brief</h3><p>Choose a monthly plan for a personalised update each morning. <a href="/pricing/">Compare plans</a>.</p></div>
       </div>
+    </section>
+    <section class="open-section" aria-labelledby="setup-title">
+      <h2 id="setup-title">Want help running Micro on your own server?</h2>
+      <p>Tell us what you want to connect and where you want to run it. We’ll discuss what’s possible and the cost of setup before you commit.</p>
+      <a href="/feedback/?setup" data-action="setup">Ask about paid setup</a>
     </section>
     <section class="open-section" aria-labelledby="feed-title">
       <h2 id="feed-title">A calmer way to keep up.</h2>
@@ -92,11 +99,11 @@
       <p class="preview-link"><a href="https://micro.mu/">Explore the start page</a></p>
     </section>
     <section class="open-section" aria-labelledby="mission-title">
-      <h2 id="mission-title">Help build a better internet.</h2>
-      <p>We want technology to work for people, not advertisers. We build open software that people can run independently, and welcome support from individuals and organisations who share that mission.</p>
+      <h2 id="mission-title">Keep control of your workspace.</h2>
+      <p>Use Micro online or <a href="/install/">host it yourself</a>. You can inspect the code and <a href="/support/">support the project</a>.</p>
       <div class="actions">
-        <a class="button" href="/support/">Support Micro</a>
-        <a href="/about/">Read our manifesto</a>
+        <a class="button" href="https://micro.mu/signup" data-action="signup">Get started free</a>
+        <a href="/about/">About Micro</a>
         <a href="https://github.com/micro/mu">Source code</a>
       </div>
     </section>

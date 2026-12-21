@@ -1,5 +1,19 @@
 const form = document.getElementById("feedback-form");
 if (form) {
+  if (new URLSearchParams(location.search).has("setup")) {
+    document.querySelector("h1").textContent = "Ask about paid setup";
+    document.querySelector(".lead").textContent = "Tell us what you want Micro to do, where it should run and your budget. Please leave an email for a reply. Don’t include passwords or access keys.";
+    form.querySelector("textarea").placeholder = "I’d like help setting up…";
+    form.querySelector("textarea").maxLength = 7985;
+    form.querySelector("input").required = true;
+    form.querySelector("label").firstChild.textContent = "Email for a reply";
+    form.addEventListener("formdata", ({ formData }) => {
+      formData.set("message", "Setup enquiry: " + formData.get("message").slice(0, 7985));
+    });
+    form.querySelector("button").textContent = "Send enquiry";
+    document.querySelector("#feedback-received p").textContent = "Your enquiry has been received.";
+  }
+  const label = form.querySelector("button").textContent;
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const button = form.querySelector('button[type="submit"]');
@@ -32,7 +46,7 @@ if (form) {
       status.textContent = "We couldn’t confirm receipt. Your message is still here; please check your connection before trying again.";
     } finally {
       button.disabled = false;
-      button.textContent = "Send feedback";
+      button.textContent = label;
     }
   });
 }

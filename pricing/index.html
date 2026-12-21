@@ -22,6 +22,7 @@
   <meta name="twitter:image" content="https://heymicro.org/images/workspace-preview.png">
   <meta name="twitter:image:alt" content="Micro workspace overview with apps, recent activity, upcoming events and Inbox.">
   <link rel="alternate" type="application/rss+xml" title="Micro Blog" href="https://heymicro.org/blog/feed.xml">
+  <script defer src="/actions.js"></script>
 </head>
 <body class="marketing">
   <main>
@@ -40,18 +41,18 @@
     <div class="feature-grid plans">
       <section>
         <h2>Free</h2><p class="price">$0</p>
-        <p>Try free public apps such as Shopping List and learning games without an account.</p>
-        <a class="button" href="https://micro.mu/">Try it out</a>
+        <p>Keep notes and manage your calendar for free. You can also <a href="https://micro.mu/apps" data-action="apps">try public apps without an account</a>.</p>
+        <a class="button" href="https://micro.mu/signup" data-action="signup">Get started free</a>
       </section>
       <section>
         <h2>Starter</h2><p class="price">$12 / month</p>
         <p>1,000 credits each month and a daily morning brief.</p>
-        <a class="button" href="https://micro.mu/account?plan=starter#subscription">Choose Starter</a>
+        <a class="button" href="https://micro.mu/account?plan=starter#subscription" data-action="starter">Choose Starter</a>
       </section>
       <section>
         <h2>Pro</h2><p class="price">$45 / month</p>
         <p>4,000 credits each month, plus a morning brief, optional daily plan and evening digest.</p>
-        <a class="button" href="https://micro.mu/account?plan=pro#subscription">Choose Pro</a>
+        <a class="button" href="https://micro.mu/account?plan=pro#subscription" data-action="pro">Choose Pro</a>
       </section>
     </div>
     <p class="plan-note">Monthly plans renew automatically and can be cancelled any time. Monthly credits expire at renewal.</p>
@@ -64,6 +65,7 @@
         <a href="https://micro.mu/account#subscription">Manage your plan</a>
       </div>
     </section>
+    <p>Running Micro on your own server? <a href="/feedback/?setup" data-action="setup">Ask about paid setup</a>.</p>
     <footer class="inline-links">
       <a href="/">Micro</a><a href="/install/">Host your own workspace</a><a href="/privacy/">Privacy</a><a href="/feedback/">Feedback</a>
     </footer>
